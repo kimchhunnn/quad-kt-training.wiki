@@ -1,4 +1,7 @@
 ### Table of Contents:
+1. Git commit message  
+1.1. Components  
+1.2. Template
 
 3 components of git commit message:
 1. Style.
@@ -15,9 +18,9 @@ Summarize changes in around 50 characters or less
 
 [Body]
 Explanatory:
-- Explanatory text should be include only when necessary
+- Explanatory text should be included only when necessary
 - Wrap it to 72 characters per line, manually
-- Body has to be separated from subject by blank line
+- Body has to be separated from the subject by a blank line
 
 Problem solved by this commit:
 - Explain the problem that this commit is solving
