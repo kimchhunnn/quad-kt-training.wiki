@@ -1,9 +1,9 @@
 ## Table of Contents:
 1. Git commit message  
 1.1. [Components](https://github.com/kimchhunnn/quad-kt-training/wiki/Quad-Training-1.4--1/_edit#3-components-of-git-commit-message)  
-1.2. Template  
-1.3. Single-line
-1.4. Seven rules
+1.2. [Template](https://github.com/kimchhunnn/quad-kt-training/wiki/Quad-Training-1.4/_edit#full-commit-message-template)  
+1.3. [Single-line](https://github.com/kimchhunnn/quad-kt-training/wiki/Quad-Training-1.4/_edit#single-line)  
+1.4. [Seven rules](https://github.com/kimchhunnn/quad-kt-training/wiki/Quad-Training-1.4/_edit#the-seven-rules-of-a-great-git-commit-message)
 
 ***
 
@@ -69,18 +69,20 @@ Trailing punctuation is unnecessary in subject lines. Besides, space is precious
 
 5. **Use the imperative mood in the subject line**  
 The best way to write a short, effective and hit-the-point subject line is to use imperative mood instead of the indicative mood. Example:  
-`Fix Sign-in button` instead of `The Sign-in button is fixed`
-> Info: The imperative mood is a grammatical mood that forms a command or request.
-
+`Fix Sign-in button` instead of `The Sign-in button is fixed`  
 A Rule of thumb:  
 Your subject line is imperative enough if it makes sense when complete the following sentence:  
 * If applied, this commit will **_your subject line here_**
+
 Example:  
 * If applied, this commit will fix sign-in button
-* If applied, this commit will update loading icon.
+* If applied, this commit will update loading icon.  
+
 Notice how this doesn’t work for the other non-imperative forms:  
 * If applied, this commit will changing behavior of X
 * If applied, this commit will more fixes for broken stuff
+
+> Info: The imperative mood is a grammatical mood that forms a command or request.
 
 6. **Wrap the body at 72 characters**  
 Git never wraps text automatically. When you write the body of a commit message, you must mind its right margin, and wrap text manually.
